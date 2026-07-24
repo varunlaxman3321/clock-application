@@ -1,0 +1,1 @@
+function u(){const d=new Date();clock.textContent=d.toLocaleTimeString();date.textContent=d.toDateString()}setInterval(u,1000);u();
